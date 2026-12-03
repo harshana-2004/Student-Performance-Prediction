@@ -7,7 +7,7 @@ import os
 
 st.set_page_config(
     page_title="Student Performance Prediction",
-    page_icon="🎓",
+ 
     layout="wide"
 )
 
@@ -87,7 +87,7 @@ def encode_student(student_data):
     return pd.DataFrame([encoded], columns=feature_columns)
 
 
-st.sidebar.title("🎓 Student ML Dashboard")
+st.sidebar.title("Student ML Dashboard")
 st.sidebar.write("Academic Performance Prediction")
 st.sidebar.divider()
 
@@ -101,7 +101,7 @@ st.sidebar.info("Student Academic Performance Prediction")
 
 if page == "Home":
 
-    st.title("🎓 Student Academic Performance Prediction")
+    st.title("Student Academic Performance Prediction")
 
     st.subheader(
         "Predict student final grades using Machine Learning."
@@ -123,22 +123,22 @@ if page == "Home":
 
     st.divider()
 
-    st.subheader("🚀 Application Features")
+    st.subheader("Application Features")
 
     col1, col2 = st.columns(2)
 
     with col1:
         st.markdown("""
-        - 🎯 Final grade prediction
-        - 📊 Academic performance visualization
-        - 📈 Grade comparison
+        -  Final grade prediction
+        -  Academic performance visualization
+        -  Grade comparison
         """)
 
     with col2:
         st.markdown("""
-        - 🤖 Machine Learning integration
-        - 📥 Download prediction reports
-        - 🎓 Student information analysis
+        -  Machine Learning integration
+        -  Download prediction reports
+        -  Student information analysis
         """)
 
     st.info(
@@ -148,14 +148,14 @@ if page == "Home":
 
 elif page == "Prediction":
 
-    st.title("🎯 Student Grade Prediction")
+    st.title("Student Grade Prediction")
 
     st.write("Enter the student's information below.")
     st.divider()
 
     with st.form("student_prediction_form"):
 
-        st.subheader("👤 Personal Information")
+        st.subheader("Personal Information")
 
         col1, col2, col3 = st.columns(3)
 
@@ -175,7 +175,7 @@ elif page == "Prediction":
 
         st.divider()
 
-        st.subheader("👨‍👩‍👦 Family Information")
+        st.subheader("Family Information")
 
         col1, col2 = st.columns(2)
 
@@ -201,7 +201,7 @@ elif page == "Prediction":
 
         st.divider()
 
-        st.subheader("📚 Academic Information")
+        st.subheader("Academic Information")
 
         col1, col2, col3 = st.columns(3)
 
@@ -310,7 +310,7 @@ elif page == "Prediction":
             )
 
         submitted = st.form_submit_button(
-            "🚀 Predict Final Grade",
+            "Predict Final Grade",
             use_container_width=True
         )
 
@@ -359,7 +359,7 @@ elif page == "Prediction":
             )[0]
 
             st.divider()
-            st.subheader("🎯 Prediction Results")
+            st.subheader("Prediction Results")
 
             col1, col2 = st.columns(2)
 
@@ -372,18 +372,18 @@ elif page == "Prediction":
             with col2:
                 if prediction >= 15:
                     st.success(
-                        "Excellent Predicted Performance 🌟"
+                        "Excellent Predicted Performance "
                     )
                 elif prediction >= 10:
                     st.info(
-                        "Moderate Predicted Performance 👍"
+                        "Moderate Predicted Performance "
                     )
                 else:
                     st.warning(
-                        "Additional Academic Support May Help 📚"
+                        "Additional Academic Support May Help "
                     )
 
-            st.subheader("📈 Academic Performance Analysis")
+            st.subheader("Academic Performance Analysis")
 
             fig, ax = plt.subplots(figsize=(9, 5))
 
